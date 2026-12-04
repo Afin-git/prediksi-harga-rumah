@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+matplotlib.pylt
+sklearn
+joblib
+seaborn
