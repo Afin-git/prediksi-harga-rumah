@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏠 Prediksi Harga Rumah (House Price Prediction)
 
 Proyek Machine Learning untuk memprediksi harga jual rumah berdasarkan karakteristik properti menggunakan algoritma regresi.
@@ -164,3 +165,6 @@ Aplikasi dikembangkan menggunakan Streamlit agar pengguna dapat memasukkan karak
 **Nama:** Muhammad Afin Faza
 
 **Proyek:** Prediksi Harga Rumah menggunakan Machine Learning
+=======
+# prediksi-harga-rumah
+>>>>>>> 5f26b9f56259170597dbd34373212cc64a87364e
